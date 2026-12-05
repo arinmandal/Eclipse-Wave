@@ -1,27 +1,29 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Eclipse Wave Banner" width="100%" />
+  <img src="assets/banner.png" alt="Eclipse Wave" width="100%" />
 </p>
 
 <h1 align="center">🌊 Eclipse Wave</h1>
 
 <p align="center">
-  <strong>A cosmic theme collection — four variants — built for long coding sessions, late nights, and everything in between.</strong>
+  <strong>Four soothing themes for every hour you code — from first light to midnight.</strong><br />
+  Soft on your eyes, clear in your terminal, calm while your AI writes the next diff.
 </p>
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=ArinMandal.eclipse-wave">
-    <img src="https://img.shields.io/visual-studio-marketplace/v/ArinMandal.eclipse-wave?label=version&color=B8A0FF&labelColor=1E2030" alt="Version" />
+    <img src="https://img.shields.io/visual-studio-marketplace/v/ArinMandal.eclipse-wave?label=version&color=929BE4&labelColor=12151F" alt="Version" />
   </a>
   <a href="https://marketplace.visualstudio.com/items?itemName=ArinMandal.eclipse-wave">
-    <img src="https://img.shields.io/visual-studio-marketplace/i/ArinMandal.eclipse-wave?label=installs&color=89DCEB&labelColor=1E2030" alt="Installs" />
+    <img src="https://img.shields.io/visual-studio-marketplace/i/ArinMandal.eclipse-wave?label=installs&color=54BAC7&labelColor=12151F" alt="Installs" />
   </a>
   <a href="https://marketplace.visualstudio.com/items?itemName=ArinMandal.eclipse-wave">
-    <img src="https://img.shields.io/visual-studio-marketplace/r/ArinMandal.eclipse-wave?label=rating&color=A8D8A0&labelColor=1E2030" alt="Rating" />
+    <img src="https://img.shields.io/visual-studio-marketplace/r/ArinMandal.eclipse-wave?label=rating&color=C7AF7B&labelColor=12151F" alt="Rating" />
   </a>
   <a href="LICENSE">
-    <img src="https://img.shields.io/badge/license-MIT-FAB387?labelColor=1E2030" alt="License" />
+    <img src="https://img.shields.io/badge/license-MIT-6FB592?labelColor=12151F" alt="License" />
   </a>
 </p>
+
 <p align="center">
   <a href="https://ko-fi.com/arinmandal"><img src="https://img.shields.io/badge/Support%20on%20Ko--fi-FF5E5B?logo=kofi&logoColor=white" alt="Support on Ko-fi" /></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=ArinMandal.eclipse-wave&ssr=false#review-details">⭐ Rate Eclipse Wave</a>
@@ -29,106 +31,98 @@
 
 ---
 
-Eclipse Wave started as a single dark theme and grew into a full family. Every variant shares the same cosmic DNA — space-inspired syntax colors, careful contrast, and attention to the parts of VS Code most themes ignore. Pick the one that matches your environment and your hours.
+## 🕰️ One theme for every hour
+
+Eclipse Wave follows one idea: **a single night by the ocean, from the moment the moon covers the sun to the first light after.** Each variant is one moment of that night, so you can switch with your day and never feel like you changed themes.
+
+| When you code             | Variant                   | The feeling                               |
+| ------------------------- | ------------------------- | ----------------------------------------- |
+| ☀️ Morning & bright rooms | **Eclipse Wave Light**    | Warm dawn paper, deep violet ink          |
+| 🌊 Day to evening         | **Eclipse Wave**          | Night sky over the ocean — the original   |
+| ⛈️ Overcast & focus days  | **Eclipse Wave Storm**    | Cloud-grey sky, lightning-yellow keywords |
+| 🌙 Late night & OLED      | **Eclipse Wave Midnight** | True black, soft moonlight, aurora colors |
+
+Turn on **[Eclipse Mode](#-eclipse-mode--auto-day--night)** and VS Code switches between them for you.
 
 ---
 
-## 🌑 Eclipse Wave — Dark
+## ☀️ Eclipse Wave Light
 
-> TypeScript · deep cosmic dark · the original
+> React JSX · first light · built for daylight
 
 <p align="center">
-  <img src="assets/dark-preview.ts.png" alt="Eclipse Wave Dark — TypeScript preview" width="100%" />
+  <img src="assets/light-preview.png" alt="Eclipse Wave Light — React JSX preview" width="100%" />
 </p>
 
-The original Eclipse Wave. Blue-tinted dark background with a violet-to-sky-blue keyword/function split, warm amber variables, and soft muted comments that stay readable without competing for attention.
+The first light after the eclipse. A **warm paper** background instead of glaring white, **deep violet ink**, and gentle contrast that stays readable in a sunny room — no washed-out comments, no faint git colors.
 
 ---
 
-## ☀️ Eclipse Wave — Light
+## 🌊 Eclipse Wave
 
-> React JSX · soft nebula white · built for daylight
+> TypeScript · night sky over the ocean · the original
 
 <p align="center">
-  <img src="assets/light-preview.tsx.png" alt="Eclipse Wave Light — React JSX preview" width="100%" />
+  <img src="assets/dark-preview.png" alt="Eclipse Wave — TypeScript preview" width="100%" />
 </p>
 
-Eclipse Wave's daytime companion. An off-white background that removes the glare of pure white, with every accent color deepened and desaturated for high contrast readability without losing the cosmic feel.
+Straight from the logo: **violet eclipse** keywords, **wave-cyan** functions and **cream moonlight** strings on a deep night-sky blue. Calm enough for a full workday, with enough color to read code at a glance.
 
 ---
 
-## 🌚 Eclipse Wave — Midnight
+## ⛈️ Eclipse Wave Storm
 
-> Python · true OLED black · late-night sessions
+> Rust · thunderstorm · cloud-grey calm
 
 <p align="center">
-  <img src="assets/midnight-preview.py.png" alt="Eclipse Wave Midnight — Python preview" width="100%" />
+  <img src="assets/storm-preview.png" alt="Eclipse Wave Storm — Rust preview" width="100%" />
 </p>
 
-Built for OLED displays and 2am coding. True black background with vivid, saturated accents — emerald strings, warm orange variables, violet keywords — colors that hold their own on pure black without turning neon.
+A **cloud-grey** sky instead of another blue-black. **Lightning-yellow** keywords, **electric-cyan** functions and **rain-washed mint** strings: bold accents on the calmest background in the family.
 
 ---
 
-## ⛈️ Eclipse Wave — Storm
+## 🌙 Eclipse Wave Midnight
 
-> Rust · deep blue-black · cool and bold
+> Python · moon & aurora · true OLED black
 
 <p align="center">
-  <img src="assets/storm-preview.rs.png" alt="Eclipse Wave Storm — Rust preview" width="100%" />
+  <img src="assets/midnight-preview.png" alt="Eclipse Wave Midnight — Python preview" width="100%" />
 </p>
 
-A cool blue-black canvas with strong color separation. Red-orange keywords, purple functions, light-blue strings — each token role is unmistakably distinct. Built for when you want drama without darkness.
+For 2 a.m. and OLED screens. **True black**, with text softened to **moonlight grey** so it doesn't glow or blur on black, and an **aurora** of green, violet and pink. No neon.
 
----
+## ✨ Why Eclipse Wave
 
-## ✨ Features
+- 👓 **Soothing by design** — every color is tuned by measurement, not by eye: soft text contrast (~10.5:1), syntax colors in one calm band, quiet comments and line numbers. Tested against the most-installed themes on the Marketplace.
+- ♿ **Accessible** — every syntax color passes **WCAG AA**, checked automatically on every build.
+- 🤖 **Made for the AI era** — you read more than you write now: AI diffs, chat answers, agent output. Diff, merge and inline-suggestion colors are tuned to be clear without shouting.
+- 🖥️ **Terminal colors that match** — all 16 terminal colors are designed for each variant, inside VS Code and out. Agent CLIs that use your terminal's colors look like Eclipse Wave too.
+- 🌓 **Eclipse Mode** — automatic Light-by-day, Midnight-by-night switching.
+- 🎯 **Complete** — 300+ UI colors: tabs, sidebar, git decorations, diff & merge editor, debug, notebooks, charts, all 35 IntelliSense icons, bracket pairs.
+- 🌐 **Every language** — semantic highlighting for TypeScript, Python, Rust, Go, Java, C#, React, HTML, CSS, Markdown, SQL, Shell, YAML, TOML, Docker and more.
 
-- 🌌 **Four Variants** — Dark, Light, Midnight (OLED), and Storm in one extension
-- 🎨 **Cosmic Color Palette** — Space-inspired accents, WCAG AA contrast verified on every build
-- 👓 **Eye Comfort First** — Softened tones for 4-8+ hour sessions; Midnight built specifically for late nights and OLED
-- ⚡ **Semantic Highlighting** — Full semantic token coverage for TypeScript, Rust, Python and more — including `*.mutable`, `*.async`, `*.deprecated` modifiers
-- 🌐 **Multi-language** — JS, TS, Python, React, Go, Rust, Java, C#, SCSS, GraphQL, HTML, Markdown, SQL, Shell, TOML, Docker & more
-- 🎯 **Complete IntelliSense Icons** — All 35 `symbolIcon.*` colors themed (the autocomplete icons most themes leave as defaults)
-- 🖥️ **Full 16-color Terminal** — All ANSI standard + bright variants covered; `git log`, `jest`, `npm` output looks correct
-- 🤖 **AI-Ready** — Ghost text styling for Copilot and inline suggestions
-- 🔗 **305+ UI Color Keys** — Tabs, sidebar, terminal, debug, charts, command center, notebooks, diff editor — everything
-- 🧩 **Bracket Pair Colorization** — Six distinct colors per bracket level
+**For everyone:** if you're writing your first `print("hello")`, vibe coding with an AI agent, or shipping production systems, Eclipse Wave stays out of your way and lets the code speak.
 
 ---
 
 ## 🚀 Installation
 
-1. Open **Extensions** sidebar in VS Code (`Ctrl+Shift+X`)
-2. Search for **Eclipse Wave**
-3. Click **Install**
-4. Press `Ctrl+K Ctrl+T` and select your variant:
-   - **Eclipse Wave** — deep cosmic dark, the original
-   - **Eclipse Wave Light** — soft nebula white for daytime
-   - **Eclipse Wave Midnight** — true OLED black, vivid palette for late nights
-   - **Eclipse Wave Storm** — deep blue-black, bold and cool
+**VS Code**
+
+1. Open **Extensions** (`Ctrl+Shift+X`) and search **Eclipse Wave**
+2. Click **Install**
+3. Press `Ctrl+K Ctrl+T` and pick a variant
+
+**Cursor, Windsurf, VSCodium and other editors that use Open VSX**
+
+Search **Eclipse Wave** in the Extensions view, install, then run **Preferences: Color Theme**.
 
 ---
 
-## ⚙️ Recommended Settings
+## 🌓 Eclipse Mode — Auto Day / Night
 
-```json
-{
-	"editor.fontFamily": "'JetBrains Mono', 'Fira Code', Consolas, monospace",
-	"editor.fontSize": 14,
-	"editor.fontLigatures": true,
-	"editor.cursorBlinking": "smooth",
-	"editor.cursorSmoothCaretAnimation": "on",
-	"editor.smoothScrolling": true,
-	"editor.bracketPairColorization.enabled": true,
-	"editor.guides.bracketPairs": "active"
-}
-```
-
----
-
-## 🌓 Eclipse Mode — Auto Day/Night
-
-Let VS Code switch automatically: **Light** during the day, **Midnight** at night. It follows your operating system's light/dark setting.
+Let VS Code follow your operating system: **Light** by day, **Midnight** by night.
 
 Add this to your `settings.json` (`Ctrl+Shift+P` → **Preferences: Open User Settings (JSON)**):
 
@@ -140,13 +134,15 @@ Add this to your `settings.json` (`Ctrl+Shift+P` → **Preferences: Open User Se
 }
 ```
 
-> Tip: swap `Eclipse Wave Midnight` for `Eclipse Wave` or `Eclipse Wave Storm` if you prefer.
+> Tip: prefer a softer night? Use `Eclipse Wave` or `Eclipse Wave Storm` as your dark theme.
 
 ---
 
-## 🖥️ Terminal Ports
+## 🖥️ Terminal Colors
 
-Use Eclipse Wave colors outside VS Code too.
+**Inside VS Code** — nothing to do. The integrated terminal already uses each variant's matching colors.
+
+**AI agents in the terminal** — CLI tools that follow your terminal's 16 colors pick up Eclipse Wave automatically. In Claude Code, for example, run `/theme` and choose the **ANSI** option to use them.
 
 ### Windows Terminal
 
@@ -154,7 +150,7 @@ Use Eclipse Wave colors outside VS Code too.
 
 1. Download [`windows-terminal.json`](https://raw.githubusercontent.com/arinmandal/Eclipse-Wave/main/extras/windows-terminal.json).
 2. Put it in `%LOCALAPPDATA%\Microsoft\Windows Terminal\Fragments\EclipseWave\` (create the folder).
-3. Restart Windows Terminal → `Ctrl+,` → **Profiles → Defaults → Appearance → Color scheme** → **Eclipse Wave** (or Light / Midnight / Storm).
+3. Restart Windows Terminal → `Ctrl+,` → **Profiles → Defaults → Appearance → Color scheme** → pick an Eclipse Wave variant.
 
 **Option B — manual**
 
@@ -162,30 +158,60 @@ Use Eclipse Wave colors outside VS Code too.
 2. Paste the scheme objects from the file into the `"schemes": [ ... ]` list and save.
 3. Pick the scheme in Settings as above.
 
+### iTerm2 (macOS)
+
+1. Download a preset from [`extras/iterm`](https://github.com/arinmandal/Eclipse-Wave/tree/main/extras/iterm) — one file per variant.
+2. iTerm2 → **Settings → Profiles → Colors → Color Presets → Import…**
+3. Select the imported preset from **Color Presets**.
+
 ---
 
-## 🛠️ Contribution
+## ⚙️ Recommended Settings
 
-Contributions are welcome! 🎉
+```json
+{
+	"editor.fontFamily": "'JetBrains Mono', 'Fira Code', Consolas, monospace",
+	"editor.fontSize": 14,
+	"editor.lineHeight": 1.6,
+	"editor.fontLigatures": true,
+	"editor.cursorBlinking": "smooth",
+	"editor.cursorSmoothCaretAnimation": "on",
+	"editor.smoothScrolling": true,
+	"editor.bracketPairColorization.enabled": true,
+	"editor.guides.bracketPairs": "active"
+}
+```
 
-1. Fork the repo
-2. Create a new branch (`git checkout -b feature-new`)
-3. Commit your changes (`git commit -m 'Add new feature'`)
-4. Push to the branch (`git push origin feature-new`)
-5. Open a Pull Request
+---
+
+## 🕊️ Prefer the v2 colors?
+
+Version 3.0.0 is a full color redesign. To keep the previous look: open Extensions, right-click **Eclipse Wave** → **Install Specific Version…** → **2.2.0**, then turn off **Auto Update** for it.
+
+---
+
+## 💜 Support
+
+If Eclipse Wave makes your hours at the editor a little calmer, you can [buy me a coffee on Ko-fi](https://ko-fi.com/arinmandal) or [leave a rating](https://marketplace.visualstudio.com/items?itemName=ArinMandal.eclipse-wave&ssr=false#review-details). Both help more people find it.
+
+---
+
+## 🛠️ Contributing
+
+Issues and pull requests are welcome!
+
+1. Fork the repo and create a branch (`git checkout -b feature-new`)
+2. Change colors only in `src/palette.ts`, then run `npm run build`
+3. Commit, push and open a pull request
 
 ---
 
 ## 📜 License
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-Eclipse Wave is released under the **MIT License** — free to use, modify, and share.
+[MIT](LICENSE) — free to use, modify and share.
 
 ---
 
 ## 👤 Author
 
-Built with ❤️ by **Arin Mandal**
-
-- GitHub: [@arinmandal](https://github.com/arinmandal)
+Built with ❤️ by **Arin Mandal** · GitHub: [@arinmandal](https://github.com/arinmandal)
