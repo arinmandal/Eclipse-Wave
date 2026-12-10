@@ -3,6 +3,48 @@
 All notable changes to **Eclipse Wave** will be documented in this file.
 This project follows [Semantic Versioning](https://semver.org).
 
+## [3.0.0] – 2026-12-05
+
+### 🌘 A new identity: one night by the ocean
+
+Every variant is now one moment of the same night, so the family finally feels like one theme.
+
+- **Eclipse Wave Light** — first light: warm dawn paper instead of glaring white, deep violet ink
+- **Eclipse Wave** — night sky over the ocean, straight from the logo: violet eclipse keywords, wave-cyan functions, cream moonlight strings
+- **Eclipse Wave Storm** — new cloud-grey background (was blue-black), lightning-yellow keywords
+- **Eclipse Wave Midnight** — moon & aurora on true OLED black, with text softened to moonlight grey to avoid glow on black
+
+### 👓 Soothing by design
+
+- Every color is now calculated to a contrast target instead of picked by eye
+- Body text ~10.5:1 (Light ~12.5:1) — softer than before, still crisp
+- Syntax colors sit in one calm band (~6.6–8.8:1), with lower saturation: nothing shouts, nothing hides
+- Quieter comments (~3.9:1), operators and punctuation; line numbers easier to read (~2.6:1)
+- Seamless window: status bar and activity bar now share the editor background
+- Every syntax color still passes WCAG AA, checked on every build
+
+### 🤖 Built for the AI era
+
+- Diff, merge, git and error colors now follow each variant's palette — clearer when reviewing AI-written changes
+- All 16 terminal colors redesigned per variant, so agent CLIs that use your terminal's colors match the editor
+
+### 🖥️ Terminal ports
+
+- Windows Terminal: all 4 variants, v3 colors
+- New: iTerm2 presets for all 4 variants (`extras/iterm/`)
+
+### 🐛 Fixes
+
+- Light: git decorations, errors and warnings were nearly invisible (1.7:1) — now 5.4–5.9:1
+- Light: terminal yellow was purple and terminal white matched the background
+- Error, warning and git colors were left over from v1 in every variant — now part of each palette
+
+### ⚠️ Upgrading
+
+This is a full color redesign. Prefer the old look? Right-click Eclipse Wave in Extensions → **Install Specific Version…** → **2.2.0**.
+
+---
+
 ---
 
 ## [2.2.0] – 2026-11-26
