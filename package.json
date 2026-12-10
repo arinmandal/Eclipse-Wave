@@ -2,7 +2,7 @@
   "name": "eclipse-wave",
   "displayName": "Eclipse Wave – Soothing Dark, Light & OLED Themes",
   "description": "Four soothing themes for every hour you code: Light for mornings, Eclipse Wave and Storm for the day, Midnight (true OLED black) for late nights. Eye-comfort contrast, WCAG AA, matching terminal colors for AI agents and CLIs.",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "publisher": "ArinMandal",
   "license": "MIT",
   "repository": {
