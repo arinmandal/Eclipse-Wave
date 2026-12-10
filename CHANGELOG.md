@@ -9,10 +9,10 @@ This project follows [Semantic Versioning](https://semver.org).
 
 Every variant is now one moment of the same night, so the family finally feels like one theme.
 
-- **Eclipse Wave** — night sky over the ocean, straight from the logo: violet eclipse keywords, wave-cyan functions, cream moonlight strings
 - **Eclipse Wave Light** — first light: warm dawn paper instead of glaring white, deep violet ink
-- **Eclipse Wave Midnight** — moon & aurora on true OLED black, with text softened to moonlight grey to avoid glow on black
+- **Eclipse Wave** — night sky over the ocean, straight from the logo: violet eclipse keywords, wave-cyan functions, cream moonlight strings
 - **Eclipse Wave Storm** — new cloud-grey background (was blue-black), lightning-yellow keywords
+- **Eclipse Wave Midnight** — moon & aurora on true OLED black, with text softened to moonlight grey to avoid glow on black
 
 ### 👓 Soothing by design
 
