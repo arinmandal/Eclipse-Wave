@@ -51,7 +51,7 @@ jobs:
 
   # ── Publish only on version tags (v*) ──────────────────────
   publish:
-    name: Publish to Marketplace
+    name: Publish to Marketplace & Open VSX
     needs: build-and-check
     runs-on: ubuntu-latest
     if: startsWith(github.ref, 'refs/tags/v')
@@ -69,7 +69,15 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Package extension
+        run: npm run package -- --no-yarn --out eclipse-wave.vsix
+
       - name: Publish to VS Code Marketplace
-        run: npm run publish:market
+        run: npx vsce publish --packagePath eclipse-wave.vsix
         env:
           VSCE_PAT: ${{ secrets.VSCE_PAT }}
+
+      - name: Publish to Open VSX
+        run: npx --yes ovsx publish eclipse-wave.vsix
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
