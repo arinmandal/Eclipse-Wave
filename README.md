@@ -114,7 +114,7 @@ For 2 a.m. and OLED screens. **True black**, with text softened to **moonlight g
 2. Click **Install**
 3. Press `Ctrl+K Ctrl+T` and pick a variant
 
-**Cursor / Windsurf: coming soon to Open VSX.**
+**Cursor / Windsurf / VSCodium** (via [Open VSX](https://open-vsx.org/extension/ArinMandal/eclipse-wave))
 
 Search **Eclipse Wave** in the Extensions view, install, then run **Preferences: Color Theme**.
 

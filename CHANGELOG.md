@@ -3,6 +3,10 @@
 All notable changes to **Eclipse Wave** will be documented in this file.
 This project follows [Semantic Versioning](https://semver.org).
 
+## [3.0.3] – 2026-12-29
+
+- Now on Open VSX: install directly in Cursor, Windsurf and VSCodium
+
 ## [3.0.0] – 2026-12-05
 
 ### 🌘 A new identity: one night by the ocean
